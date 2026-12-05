@@ -24,6 +24,7 @@
       "!**/website-argos/screenshots/**",
       "!**/storybook/.storybook/themes.css",
       "!**/storybook/storybook-static/**",
+      "!**/.agents/skills/visual-check/**",
       "!**/*.md",
       "!**/*.yaml",
       "!**/*.yml"
