@@ -48,7 +48,7 @@ function handleClick(event: MouseEvent & { currentTarget: EventTarget & HTMLInpu
 </script>
 
 <label class="flex flex-row items-center {className}">
-  <div class="relative p-2 self-start" class:mt-0.5={!!children} class:mr-1={!!children}>
+  <div class="relative p-3 self-start" class:mt-0.5={!!children} class:mr-1={!!children}>
     <div
       class="grid absolute left-0 top-0"
       title={disabled ? disabledTooltip : title}
