@@ -5,7 +5,9 @@ import { defineVisualCheck } from '@visual-check/storybook';
 //   parameters: { ...visualCheck({}) },
 export const visualCheck = defineVisualCheck({
   modes: {
-    // Each mode a story lists adds one snapshot besides its default capture. For example:
-    // mobile: { viewport: { width: 375, height: 667, deviceScaleFactor: 2, touch: true } },
+    // The themes addon's `theme` global: the default capture is the light theme.
+    dark: { globals: { theme: 'dark' } },
+    'hc-light': { globals: { theme: 'hc-light' } },
+    'hc-dark': { globals: { theme: 'hc-dark' } },
   },
 });
