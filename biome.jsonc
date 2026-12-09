@@ -25,6 +25,7 @@
       "!**/storybook/.storybook/themes.css",
       "!**/storybook/storybook-static/**",
       "!**/.agents/skills/visual-check/**",
+      "!**/.claude/skills/visual-check/**",
       "!**/*.md",
       "!**/*.yaml",
       "!**/*.yml"
